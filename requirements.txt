@@ -3,4 +3,4 @@ pip==26.2.2
 uvicorn==0.54.0
 geopandas==1.2.0
 pyarrow==26.0.1
-duckdb==2.0.0
+duckdb==2.0.1
